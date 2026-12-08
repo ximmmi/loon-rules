@@ -12,6 +12,7 @@
 | `rules/Direct.list` | `DIRECT` | 自用强制直连补充（被误走代理的国内站点、网银、国内大体积更新 CDN） |
 | `rules/AI.list` | `AI专线` | 自用 AI 工具、模型 API、AI IDE 域名补充 |
 | `rules/Payment.list` | `跨境支付` | 跨境支付结账与 IP 纯净度 / DNS 防泄露检测站集合 |
+| `rules/Polymarket.list` | `Polymarket` | Polymarket 预测市场（主站 / 交易接口 / 短链 / 媒体桶 / Magic 登录） |
 | `rules/Proxy.list` | `默认代理` | 日常遇到打不开或被阻断的小众海外网站补充 |
 
 ## 编写语法提示

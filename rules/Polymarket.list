@@ -1,0 +1,17 @@
+# 自用 Polymarket 预测市场分流规则 (policy=Polymarket)
+# 用途：覆盖主站 / CLOB / Gamma / Data / Relayer / Bridge / WebSocket / 短链 / 媒体桶 / Magic 邮箱钱包登录
+# 注意：远程规则文件内每行末尾【不要】写策略名，策略已在 Loon.conf 的 [Remote Rule] 中绑定为 Polymarket
+
+# 核心站点、交易/行情 API、Relayer、Bridge 与实时 WebSocket（*.polymarket.com）
+DOMAIN-SUFFIX,polymarket.com
+DOMAIN-SUFFIX,poly.market
+DOMAIN-SUFFIX,polymarket.us
+
+# 官方市场图标与附件 S3 存储桶
+DOMAIN,polymarket-upload.s3.us-east-2.amazonaws.com
+
+# Magic 邮箱 / OAuth 无密码登录与嵌入式钱包（保持与主站出口 IP 一致）
+DOMAIN-SUFFIX,magic.link
+
+# 衍生静态资源与关键词兜底
+DOMAIN-KEYWORD,polymarket
